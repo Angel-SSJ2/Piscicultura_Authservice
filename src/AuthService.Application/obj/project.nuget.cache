@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "8cVhlVlcARg=",
+  "success": true,
+  "projectFilePath": "/home/angelssj1/Documentos/Psicultura/Piscicultura_AuthService/src/AuthService.Application/AuthService.Application.csproj",
+  "expectedPackageFiles": [
+    "/home/angelssj1/.nuget/packages/bcrypt.net-next/4.0.3/bcrypt.net-next.4.0.3.nupkg.sha512",
+    "/home/angelssj1/.nuget/packages/mongodb.bson/2.28.0/mongodb.bson.2.28.0.nupkg.sha512",
+    "/home/angelssj1/.nuget/packages/system.memory/4.5.5/system.memory.4.5.5.nupkg.sha512",
+    "/home/angelssj1/.nuget/packages/system.runtime.compilerservices.unsafe/5.0.0/system.runtime.compilerservices.unsafe.5.0.0.nupkg.sha512",
+    "/home/angelssj1/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.28/microsoft.aspnetcore.app.ref.8.0.28.nupkg.sha512"
+  ],
+  "logs": []
+}

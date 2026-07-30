@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "d9lXE4jkeVc=",
+  "success": true,
+  "projectFilePath": "/home/angelssj1/Documentos/Psicultura/Piscicultura_AuthService/src/AuthService.Domain/AuthService.Domain.csproj",
+  "expectedPackageFiles": [
+    "/home/angelssj1/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.28/microsoft.aspnetcore.app.ref.8.0.28.nupkg.sha512"
+  ],
+  "logs": []
+}
