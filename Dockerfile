@@ -25,11 +25,10 @@ WORKDIR /app
 COPY --from=build /app/publish .
 
 # Exponer el puerto
-EXPOSE 80
-EXPOSE 443
+EXPOSE 8080
 
 # Variables de entorno por defecto
-ENV ASPNETCORE_URLS=http://+:80
+ENV ASPNETCORE_URLS=http://+:8080
 ENV DOTNET_RUNNING_IN_CONTAINER=true
 
 # Ejecutar la API
