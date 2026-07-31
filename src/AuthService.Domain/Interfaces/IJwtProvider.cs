@@ -4,5 +4,5 @@ namespace AuthService.Domain.Interfaces;
 
 public interface IJwtProvider
 {
-    string GenerateToken(User user);
+    string GenerateToken(User user, string? bossId = null);
 }

@@ -13,3 +13,4 @@
 /home/angelssj1/Documentos/Psicultura/Piscicultura_AuthService/src/AuthService.Application/obj/Debug/net8.0/refint/AuthService.Application.dll
 /home/angelssj1/Documentos/Psicultura/Piscicultura_AuthService/src/AuthService.Application/obj/Debug/net8.0/AuthService.Application.pdb
 /home/angelssj1/Documentos/Psicultura/Piscicultura_AuthService/src/AuthService.Application/obj/Debug/net8.0/ref/AuthService.Application.dll
+/home/angelssj1/Documentos/Psicultura/Piscicultura_AuthService/src/AuthService.Application/obj/Debug/net8.0/AuthService.Application.sourcelink.json

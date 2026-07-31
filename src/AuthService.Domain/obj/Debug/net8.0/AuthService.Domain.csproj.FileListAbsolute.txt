@@ -9,3 +9,4 @@
 /home/angelssj1/Documentos/Psicultura/Piscicultura_AuthService/src/AuthService.Domain/obj/Debug/net8.0/refint/AuthService.Domain.dll
 /home/angelssj1/Documentos/Psicultura/Piscicultura_AuthService/src/AuthService.Domain/obj/Debug/net8.0/AuthService.Domain.pdb
 /home/angelssj1/Documentos/Psicultura/Piscicultura_AuthService/src/AuthService.Domain/obj/Debug/net8.0/ref/AuthService.Domain.dll
+/home/angelssj1/Documentos/Psicultura/Piscicultura_AuthService/src/AuthService.Domain/obj/Debug/net8.0/AuthService.Domain.sourcelink.json

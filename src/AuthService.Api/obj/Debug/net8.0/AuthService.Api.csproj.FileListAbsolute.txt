@@ -80,3 +80,4 @@
 /home/angelssj1/Documentos/Psicultura/Piscicultura_AuthService/src/AuthService.Api/obj/Debug/net8.0/AuthService.Api.pdb
 /home/angelssj1/Documentos/Psicultura/Piscicultura_AuthService/src/AuthService.Api/obj/Debug/net8.0/AuthService.Api.genruntimeconfig.cache
 /home/angelssj1/Documentos/Psicultura/Piscicultura_AuthService/src/AuthService.Api/obj/Debug/net8.0/ref/AuthService.Api.dll
+/home/angelssj1/Documentos/Psicultura/Piscicultura_AuthService/src/AuthService.Api/obj/Debug/net8.0/AuthService.Api.sourcelink.json

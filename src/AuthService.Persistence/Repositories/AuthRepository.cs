@@ -16,7 +16,14 @@ public class AuthRepository : IAuthRepository
 
     public async Task<User?> GetUserByEmailAsync(string email)
     {
-        return await _context.Users.FirstOrDefaultAsync(u => u.Correo == email);
+        if (string.IsNullOrWhiteSpace(email)) return null;
+        var lower = email.Trim().ToLower();
+        return await _context.Users.FirstOrDefaultAsync(u => u.Correo != null && u.Correo.ToLower() == lower);
+    }
+
+    public async Task<User?> GetBossByUniqueCodeAsync(string uniqueCode)
+    {
+        return await _context.Users.FirstOrDefaultAsync(u => u.Rol == "boss" && u.UniqueCode == uniqueCode);
     }
 
     public async Task<User?> GetUserByIdAsync(string id)

@@ -17,3 +17,4 @@
 /home/angelssj1/Documentos/Psicultura/Piscicultura_AuthService/src/AuthService.Persistence/obj/Debug/net8.0/AuthService.Persistence.pdb
 /home/angelssj1/Documentos/Psicultura/Piscicultura_AuthService/src/AuthService.Persistence/obj/Debug/net8.0/AuthService.Persistence.genruntimeconfig.cache
 /home/angelssj1/Documentos/Psicultura/Piscicultura_AuthService/src/AuthService.Persistence/obj/Debug/net8.0/ref/AuthService.Persistence.dll
+/home/angelssj1/Documentos/Psicultura/Piscicultura_AuthService/src/AuthService.Persistence/obj/Debug/net8.0/AuthService.Persistence.sourcelink.json

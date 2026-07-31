@@ -8,4 +8,5 @@ public class UserRegisterDto
     public string Contrasena { get; set; } = string.Empty;
     public string Rol { get; set; } = string.Empty;
     public string Telefono { get; set; } = string.Empty;
+    public string? UniqueCode { get; set; }
 }

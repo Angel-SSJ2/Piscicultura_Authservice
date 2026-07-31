@@ -27,15 +27,23 @@ public class AuthController : ControllerBase
         }
         catch (InvalidCredentialException ex)
         {
-            return Unauthorized(new { message = ex.Message });
+            return Unauthorized(new { ok = false, message = ex.Message, msg = ex.Message });
         }
         catch (UnauthorizedAccessException ex)
         {
-            return StatusCode(StatusCodes.Status403Forbidden, new { message = ex.Message });
+            return StatusCode(StatusCodes.Status403Forbidden, new { ok = false, message = ex.Message, msg = ex.Message });
+        }
+        catch (ArgumentException ex)
+        {
+            return BadRequest(new { ok = false, message = ex.Message, msg = ex.Message });
+        }
+        catch (InvalidOperationException ex)
+        {
+            return BadRequest(new { ok = false, message = ex.Message, msg = ex.Message });
         }
         catch (Exception ex)
         {
-            return StatusCode(StatusCodes.Status500InternalServerError, new { message = "Error interno del servidor", error = ex.Message });
+            return StatusCode(StatusCodes.Status500InternalServerError, new { ok = false, message = ex.Message, msg = ex.Message, error = ex.Message });
         }
     }
 

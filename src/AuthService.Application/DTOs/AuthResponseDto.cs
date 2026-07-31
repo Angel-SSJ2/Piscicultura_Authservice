@@ -8,4 +8,5 @@ public class AuthResponseDto
     public string Apellido { get; set; } = string.Empty;
     public string Correo { get; set; } = string.Empty;
     public string Rol { get; set; } = string.Empty;
+    public string? UniqueCode { get; set; }
 }
